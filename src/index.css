@@ -1,0 +1,92 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  font-family: "Inter", sans-serif;
+  color: #eef8ff;
+  background: #050810;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --bg: #050810;
+  --bg-secondary: #080d18;
+
+  --glass: rgba(14, 23, 38, 0.58);
+  --glass-light: rgba(255, 255, 255, 0.055);
+  --glass-border: rgba(255, 255, 255, 0.09);
+
+  --text: #eef8ff;
+  --text-secondary: #91a4b9;
+  --text-muted: #5f7288;
+
+  --cyan: #55edff;
+  --cyan-soft: rgba(85, 237, 255, 0.15);
+
+  --purple: #a77bff;
+  --purple-soft: rgba(167, 123, 255, 0.15);
+
+  --green: #62e6a7;
+  --green-soft: rgba(98, 230, 167, 0.15);
+
+  --orange: #ffb86b;
+  --orange-soft: rgba(255, 184, 107, 0.15);
+
+  --danger: #ff7181;
+
+  --radius: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(85, 237, 255, 0.2);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(85, 237, 255, 0.25);
+}
